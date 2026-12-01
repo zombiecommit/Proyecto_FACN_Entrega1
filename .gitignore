@@ -17,3 +17,11 @@ __pycache__/
 # Modelos y archivos generados
 *.pt
 *.pth
+
+# Dataset Fashion-MNIST
+F_MNIST_data/
+
+# Datos y archivos temporales de Entrega 2
+Entrega_2/Fashion_MNIST/F_MNIST_data/
+Entrega_2/Fashion_MNIST/__pycache__/
+*.py[cod]
